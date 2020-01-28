@@ -2,7 +2,7 @@
 - Shows plugin's help lines
 ***
 `/ar help <Command> `
-- Shows general help or specific help when a command is spefied
+- Shows general help or specific help when a command is specified
 ***
 `/ar version - Shows the current plugin's version`
 - Shows the current plugin's version
@@ -34,4 +34,7 @@
 
 `/ar reload `
 - Reloads AreaReloader's configuration file
+***
+`/ar display <AreaName> `
+- Displays particles around an area
 ***
