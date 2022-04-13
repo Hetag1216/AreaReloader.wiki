@@ -38,6 +38,6 @@
 `/ar display <AreaName> `
 - Displays particles around an area
 ***
-`/ar tps <time in milliseconds> `
-- Starts a TPS monitoring task
+`/ar cancel <AreaName | ALL> `
+- Stops the area loading for the specified area or all areas.
 ***
