@@ -33,8 +33,8 @@
 `areareloader.command.reload `
 - Gives access to the /ar reload command
 ***
-`areareloader.command.tps`
-- Gives access to the /ar tps command
+`areareloader.command.cancel`
+- Gives access to the /ar cancel command
 ***
 `areareloader.command.admin `
 - Gives access to all commands
